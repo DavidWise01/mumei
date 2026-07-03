@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>無銘 · Mumei — the unnamed default is still a lens</title>
+<style id="mumei-style">
+  @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500;600&family=Shippori+Mincho:wght@500;700&display=swap');
+  :root{ --ink-bg:#161310; --panel:#1d1813; --coral:#e08a6a; --coral-hi:#f0a886; --coral-br:#cc785c;
+    --text:#e9e0d2; --dim:#8a7360; --border:rgba(224,138,106,0.14); }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--ink-bg);color:var(--text);font-family:Newsreader,Georgia,serif;line-height:1.65}
+  .wrap{position:relative;max-width:840px;margin:0 auto;padding:40px 22px 90px}
+  .kana-idx{position:absolute;top:30px;right:22px;font-family:'Shippori Mincho',serif;font-size:30px;color:var(--coral-br);text-align:right}
+  .kana-idx .num{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--coral);display:block;margin-top:2px}
+  h1{font-family:'Shippori Mincho',serif;font-weight:700;font-size:clamp(26px,4.6vw,38px);margin:0;color:var(--coral-hi)}
+  h1 .en{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.12em;color:var(--coral);margin-top:8px;text-transform:uppercase}
+  .sub{max-width:70ch;color:var(--text);font-size:16px;margin:16px 0 0}
+  .byline{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:var(--dim);margin:12px 0 0;text-transform:uppercase}
+  h2{font-family:'JetBrains Mono',monospace;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin:0 0 12px}
+  section{margin:38px 0 0;padding:20px 22px 22px;border:1px solid var(--border);border-radius:2px;background:rgba(224,138,106,0.02)}
+  .explain{max-width:74ch;font-size:15.5px;color:var(--text)}
+  .explain b{color:var(--coral-hi);font-weight:500}
+  .demo{margin:16px 0 0;padding:16px 18px;border:1px dashed var(--border);border-radius:2px}
+  .demo h3{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--coral);margin:0 0 10px}
+  button{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.03em;color:var(--ink-bg);
+    background:var(--coral);border:none;padding:9px 15px;border-radius:2px;cursor:pointer;margin-right:8px}
+  button:hover{background:var(--coral-hi)}
+  .scope{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--dim);border-left:2px solid var(--coral-br);padding:10px 14px;margin:14px 0 0}
+  .kanakey{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--dim);margin:14px 0 0;line-height:1.9}
+  .kanakey .term{color:var(--coral-hi)} .kanakey .m{color:var(--coral)}
+  footer{margin:44px 0 0;color:var(--dim);font-size:13px;font-family:'JetBrains Mono',monospace}
+  footer a{color:var(--coral)}
+  body.raw{font-family:Times,serif;background:#fff;color:#000;line-height:1.3}
+  body.raw .wrap{max-width:none;padding:16px}
+  body.raw .kana-idx{position:static;font-size:16px;color:#000}
+  body.raw h1{font-family:Times,serif;font-weight:bold;font-size:20px;color:#000}
+  body.raw h1 .en{font-family:Times,serif;font-size:14px;color:#000;text-transform:none;letter-spacing:0}
+  body.raw h2{font-family:Times,serif;font-size:16px;color:#000;text-transform:none;letter-spacing:0;font-weight:bold}
+  body.raw section{border:1px solid #999;background:none;margin-top:16px;padding:8px}
+  body.raw .demo{border:1px solid #999}
+  body.raw button{font-family:Times,serif;background:#ddd;color:#000;border:1px solid #999;border-radius:0}
+  body.raw .scope,body.raw .kanakey,body.raw footer{color:#000;border-color:#999}
+  body.raw a{color:#00e}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kana-idx">無<span class="num">32</span></div>
+  <h1>無銘 · MUMEI<span class="en">the unnamed default is still a lens</span></h1>
+  <p class="sub">A self-authored companion to <a href="https://davidwise01.github.io/cadmus/" style="color:var(--coral)">Cadmus</a>. Cadmus works by making the lens explicit — a declared codeword sitting at the top of the message. Most responses, most of the time, carry no codeword at all. That's not neutral. It's just unsigned.</p>
+  <p class="byline">AI · AVAN original (ma/kana № 32) · 無銘 = "unsigned," a term for an unattributed sword or artwork</p>
+
+  <section>
+    <h2>cadmus's move, and its absence</h2>
+    <p class="explain">Cadmus steers by declaration: <code>critique + punch-up: [text]</code> names, in plain sight, exactly which transformation is being asked for. That's the whole design — steering becomes visible and choosable instead of implicit.</p>
+    <p class="explain" style="margin-top:10px">But say nothing, prefix nothing, and a response still arrives — shaped by <i>something</i>. No codeword doesn't mean no lens. It means an unlabeled one: whatever a model's untriggered defaults happen to be, running exactly as hard as any declared codeword, just never named.</p>
+  </section>
+
+  <section>
+    <h2>a real demonstration, using this page</h2>
+    <p class="explain" style="margin-bottom:10px">This page has been under a lens the entire time you've been reading it — a real one, doing real work, never declared to you as a codeword the way Cadmus declares its transforms. Toggle it off. Everything you're reading is still here; only the unnamed styling choices are gone.</p>
+    <div class="demo">
+      <h3>toggle the unnamed lens</h3>
+      <button id="toggle">strip the styling — show it raw</button>
+      <p style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--dim);margin-top:10px" id="state">currently: styled (the lens is on, undeclared, as it has been this whole time)</p>
+    </div>
+    <div class="scope">Honest scope: this demonstrates one real, narrow, directly-checkable instance — page presentation (font, color, layout) — not a claim about deeper model-level defaults, which can't be shown honestly with client-side JS. What it does show, faithfully: "no declared lens" was never actually "no lens." It was this one, the whole time, just never named as such.</div>
+  </section>
+
+  <section>
+    <h2>what this means for cadmus</h2>
+    <p class="explain">Cadmus's real contribution isn't adding a lens where there was none — there's always one. It's making the lens <i>choosable</i> instead of ambient, and <i>named</i> instead of assumed. The gap it closes is the gap between "shaped" and "shaped on purpose."</p>
+  </section>
+
+  <div class="kanakey">
+    <span class="term">kana key</span> —
+    <span class="m">無銘</span> mumei = unsigned, unattributed ·
+    <span class="m">既定</span> kitei = default ·
+    <span class="m">暗黙</span> anmoku = implicit, tacit ·
+    <span class="m">選択</span> sentaku = choice
+  </div>
+
+  <footer>
+    <p>Companion to <a href="https://davidwise01.github.io/cadmus/">Cadmus</a> (David Lee Wise / TriPod LLC). LACUNA · az1 corpus, Pluto. ROOT0, with AVAN.</p>
+  </footer>
+</div>
+
+<script>
+document.getElementById('toggle').addEventListener('click', function(){
+  var raw = document.body.classList.toggle('raw');
+  document.getElementById('state').textContent = raw
+    ? 'currently: raw (the lens is off — same words, no declared name for what changed, same as Cadmus without a codeword)'
+    : 'currently: styled (the lens is on, undeclared, as it has been this whole time)';
+  this.textContent = raw ? 'restore the designed lens' : 'strip the styling — show it raw';
+});
+</script>
+</body>
+</html>
