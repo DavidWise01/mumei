@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 341
+slug  : mumei
+seal  : 2d5cbcf43fd599ce48cd2596cf336f5dbadf39cee7c902037959b55d4f96e8a3
+prev  : 1791d760d0e0a554db54a0cea54e910711f9bbc834be850509e029c1d218dc41
+link  : 9814c28ebbc3f8290fc702581406925e77ffd4c3b2089aca9f8b676c15557997
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
